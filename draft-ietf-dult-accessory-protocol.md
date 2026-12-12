@@ -1090,4 +1090,6 @@ TODO
 # Acknowledgments
 {:numbered="false"}
 
-TODO acknowledge.
+The authors would like to especially thank Ben Detwiler, Zach Eddinger, David Lazarov, Karthik Pattabi, and Stefano Maggiolo, who made significant contributions to this specification.
+
+We also thank Tommy Pauly, Tunc Ertan, Chantal Stekelenburg, Eric Rescorla, Pablo Hinojosa, Watson Ladd, Yannick Sierra, Sean Turner, Maggie Delano, Corbin Stapleton, Roshan Pius, Himanshu Rawat, Simon Plovyt, and Aman Raj for their reviews, feedback, and contributions.
