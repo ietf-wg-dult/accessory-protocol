@@ -29,16 +29,6 @@ author:
     email: bledvina@apple.com
 
  -
-    fullname: David Lazarov
-    organization: Google
-    email: dlazarov@google.com
-
- -
-    fullname: Ben Detwiler
-    organization: Apple
-    email: bdetwiler@apple.com
-
- -
     fullname: Siddika Parlak Polatkan
     organization: Google
     email: siddikap@google.com
@@ -163,7 +153,7 @@ If the accessory maker chooses to continue advertising the location-enabled payl
 ### Overview
 When in location-enabled state, the accessory SHALL advertise a Bluetooth LE format, denoted the location-enabled Bluetooth advertisement payload, that is recognizable to the platforms.
 
-The primary purpose of the advertisement in the context of this specification is to allow the detection of unwanted location trackers. All accessories in scope of this document are associated with an owner. The advertisement MUST allow the owner’s platform to reliably recognize the owner's associated accessories, that is a critical signal to distinguish unwanted trackers from expected ones. False alerts associated to owned or expected accessories may otherwise desensitize users, leading them to miss relevant ones.
+The primary purpose of the advertisement in the context of this specification is to allow the detection of unwanted location trackers. All accessories in scope of this document are associated with an owner. The advertisement MUST allow the owner’s platform to reliably recognize the owner's associated accessories, that is a critical signal to distinguish unwanted trackers from expected ones. False alerts associated to owned or expected accessories may cause undue alarm for users, leading them to reach out for help when it’s not needed, or otherwise desensitize users, leading them to miss relevant alerts.
 
 ###  Location-enabled advertisement payload format
 The payload format is defined in {{table-payload-format}}
@@ -338,6 +328,9 @@ The Manufacturer Name operand contains the name of the company whose brand will 
 When the Manufacturer Name is less than 64 bytes, it SHALL be formatted either as:
 
 - a string value with length less than 64 bytes
+
+Or
+
 - a string value that is both zero-terminated and zero-padded up to 64 bytes
 
 
@@ -353,6 +346,9 @@ The Model Name operand contains the manufacturer specific model of the accessory
 When the Model Name is less than 64 bytes, it SHALL be formatted either as:
 
 - a string value with length less than 64 bytes
+
+Or
+
 - a string value that is both zero-terminated and zero-padded up to 64 bytes
 
 
