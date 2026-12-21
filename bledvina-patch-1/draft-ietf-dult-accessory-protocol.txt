@@ -1451,9 +1451,9 @@ Table of Contents
 
 3.17.  NFC Requirements
 
-   Accessories that include NFC (see Serial number identification
-   (Section 3.15.1)) MUST support the requirements from this
-   subsecction.
+   Accessories that optionally include NFC (see Serial number
+   identification (Section 3.15.1)) MUST support the requirements from
+   this subsection.
 
 3.17.1.  Hardware
 
